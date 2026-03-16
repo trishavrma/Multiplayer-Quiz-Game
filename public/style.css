@@ -1,0 +1,57 @@
+body{
+text-align:center;
+font-family:Arial;
+}
+
+button{
+padding:10px;
+margin:5px;
+}
+h1{
+    font-size: 82px;
+}
+.covered-by-your-grace-regular {
+  font-family: "Covered By Your Grace", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+h3{
+    font-size: 30px;
+}
+.lexend-zetta{
+  font-family: "Lexend Zetta", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+input{
+    text-align:center;
+    font-size: 24px;
+    background-color: #ffebeb8f;
+    border-radius: 10%;
+}
+button{
+    font-size: 28px;
+    color: #ffffff;
+    background-color: #ff00008f;
+    border-radius: 12%;
+}
+h2{
+    font-size: 90px;
+}
+
+.monsieur-la-doulaise-regular {
+  font-family: "Monsieur La Doulaise", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+.polka-dots-bg {
+    height: 300px; /* Set a specific height to see the effect */
+    background-color: #ffffff; /* Background color */
+    background-image: radial-gradient(circle at center, #ff00008f 10%, transparent 11%), 
+                      radial-gradient(circle at center, #ff00008f 10%, transparent 11%); /* Two gradients for alternating positions */
+    background-size: 40px 40px; /* Size of the repeating pattern cell */
+    background-position: 0 0, 20px 20px; /* Position of the two gradients within the cell */
+}
+ div{
+    background-color:rgba(255, 255, 255, 0.774);
+ }

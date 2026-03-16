@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Multiplayer Quiz</title>
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Covered+By+Your+Grace&family=Lexend+Zetta:wght@100..900&display=swap" rel="stylesheet">
+</head>
+
+<body class="polka-dots-bg">
+<div>
+<h1 class="covered-by-your-grace-regular">
+A Simple Quiz Game
+</h1>    
+
+
+<input class="covered-by-your-grace-regular" id="name" placeholder="Enter name">
+<button class="covered-by-your-grace-regular" onclick="joinGame()">Join</button>
+
+<h2 id="question">What is 5 + 5 ?</h2>
+
+<button class="covered-by-your-grace-regular" onclick="sendAnswer(10)">10</button>
+<button class="covered-by-your-grace-regular" onclick="sendAnswer(8)">8</button>
+<button class="covered-by-your-grace-regular" onclick="sendAnswer(6)">6</button>
+<button class="covered-by-your-grace-regular" onclick="sendAnswer(4)">4</button>
+<button class="covered-by-your-grace-regular" onclick="sendAnswer(7)">7</button>
+<h3 class="covered-by-your-grace-regular" id="name" placeholder="Enter name">
+<h3 class="covered-by-your-grace-regular" >LEADERBOARD</h3>
+<ul class="covered-by-your-grace-regular" id="scores"></ul>
+</div>
+<script src="/socket.io/socket.io.js"></script>
+<script src="script.js"></script>
+</body>
+<footer>
+
+</footer>
+</html>
